@@ -1,0 +1,11 @@
+participant_id,age,gender,response
+1,23,M,Yes
+2,27,F,No
+3,,F,Yes
+4,25,M,Yes
+5,31,F,No
+6,29,M,Yes
+7,22,F,Yes
+8,26,M,No
+9,24,F,Yes
+10,28,M,No
